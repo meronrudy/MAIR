@@ -31,5 +31,10 @@ python -m pip install -e '/Volumes/128/BLT[model]'
 ## Tools
 - `tools/bootstrap_editable.sh`: installs MAIR and BLT editable for local cross-repo development
 
+## Repo hygiene
+- generated caches and local build outputs are disposable and should not be committed
+- the standalone `/Volumes/128/BLT` repo and the nested `/Volumes/128/hybridTDA/BLT` repo are not auto-synced
+- this cleanup pass does not settle the tracked `src/*.egg-info` policy in the standalone git repos
+
 ## Plan
 - Source of truth: [`PLAN.md`](PLAN.md)
